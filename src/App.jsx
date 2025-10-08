@@ -1,11 +1,17 @@
+import Display from "./components/Display"
+import Player from "./components/Player"
+import Sidebar from "./components/Sidebar"
 
 function App() {
   
   return (
-    <>
-      <h1 className="text-4xl">Hello</h1>
-    
-    </>
+    <div className="h-screen bg-black">
+      <div className="h-[90%] flex">
+        <Sidebar/>
+        <Display/>
+      </div>
+     <Player/>
+    </div>
   )
 }
 
